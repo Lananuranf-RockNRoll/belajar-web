@@ -16,7 +16,7 @@ export default function RootLayout({ children }) {
         </main>
 
         <footer style={{ padding: "10px", background: "#222", color: "#fff" }}>
-            <p>© 2026 My Web</p>
+            <p>© 2026 Maul</p>
         </footer>
         </body>
         </html>
